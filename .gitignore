@@ -19,3 +19,8 @@ frontend/build/
 # OS/editor
 .DS_Store
 Thumbs.db
+
+
+
+.tmp
+*.tmp
